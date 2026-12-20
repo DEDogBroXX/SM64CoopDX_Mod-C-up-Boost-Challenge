@@ -1,0 +1,3 @@
+-- name: C-up Boost Challenge
+-- description: A beginner friendly hack for practicing C-up boost. This hack is currently in the demo state.\n\nAuthor: zmzmka.\n\nPorted by \\#0056bb\\\D\\#0056ff\\o\\#0080ff\\g\\#00aaff\\B\\#00d4ff\\r\\#00b7ff\\o\
+-- incompatible: romhack

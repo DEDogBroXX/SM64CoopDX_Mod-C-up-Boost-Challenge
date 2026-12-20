@@ -1,0 +1,10 @@
+const GeoLayout sl_area_2_geo_0E000484[] = {
+    GEO_NODE_START(),
+    // GEO_UPDATE_NODE_FLAGS(113, 498),
+    GEO_BRANCH_AND_LINK(NULL),
+    GEO_ZBUFFER(21),
+    // GEO_UPDATE_NODE_FLAGS(113, 302),
+    GEO_BRANCH_AND_LINK(NULL),
+    GEO_ANIMATED_PART(24, 0, -110, 713, sl_area_2_dl_007531FF),
+    GEO_RETURN(),
+};
